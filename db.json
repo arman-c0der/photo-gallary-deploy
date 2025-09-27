@@ -1,0 +1,40 @@
+{
+  "photos": [
+    {
+      "id": 1,
+      "title": "Sunset Beach",
+      "url": "https://picsum.photos/id/1015/600/400",
+      "description": "A beautiful sunset over the beach."
+    },
+    {
+      "id": 2,
+      "title": "Mountain View",
+      "url": "https://picsum.photos/id/1003/600/400",
+      "description": "Snowy mountains under a clear blue sky."
+    },
+    {
+      "id": 3,
+      "title": "City Lights",
+      "url": "https://picsum.photos/id/1011/600/400",
+      "description": "Night view of a city with glowing lights."
+    },
+    {
+      "id": 4,
+      "title": "Forest Path",
+      "url": "https://picsum.photos/id/1020/600/400",
+      "description": "A peaceful walking path inside a forest."
+    },
+    {
+      "id": 5,
+      "title": "Lake Reflection",
+      "url": "https://picsum.photos/id/1025/600/400",
+      "description": "Mountains reflecting on a calm lake."
+    },
+    {
+      "id": 6,
+      "title": "Desert Dunes",
+      "url": "https://picsum.photos/id/1002/600/400",
+      "description": "Golden sand dunes under the sunlight."
+    }
+  ]
+}
